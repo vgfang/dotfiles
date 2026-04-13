@@ -85,8 +85,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "h" },
-                "to": [{ "key_code": "left_arrow" }]
+                "from": {
+                  "key_code": "h",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "left_arrow", "modifiers": ["any"] }]
               },
               {
                 "type": "basic",
@@ -97,8 +100,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "j" },
-                "to": [{ "key_code": "down_arrow" }]
+                "from": {
+                  "key_code": "j",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "down_arrow", "modifiers": ["any"] }]
               },
               {
                 "type": "basic",
@@ -109,8 +115,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "k" },
-                "to": [{ "key_code": "up_arrow" }]
+                "from": {
+                  "key_code": "k",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "up_arrow", "modifiers": ["any"] }]
               },
               {
                 "type": "basic",
@@ -121,33 +130,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "l" },
-                "to": [{ "key_code": "right_arrow" }]
-              },
-
-              {
-                "type": "basic",
-                "conditions": [
-                  {
-                    "type": "variable_if",
-                    "name": "caps_arrows_mode",
-                    "value": 1
-                  }
-                ],
-                "from": { "key_code": "q" },
-                "to": [{ "key_code": "escape" }]
-              },
-              {
-                "type": "basic",
-                "conditions": [
-                  {
-                    "type": "variable_if",
-                    "name": "caps_arrows_mode",
-                    "value": 1
-                  }
-                ],
-                "from": { "key_code": "semicolon" },
-                "to": [{ "key_code": "escape" }]
+                "from": {
+                  "key_code": "l",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "right_arrow", "modifiers": ["any"] }]
               },
 
               {
@@ -159,7 +146,41 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "n" },
+                "from": {
+                  "key_code": "q",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "escape" }]
+              },
+              {
+                "type": "basic",
+                "conditions": [
+                  {
+                    "type": "variable_if",
+                    "name": "caps_arrows_mode",
+                    "value": 1
+                  }
+                ],
+                "from": {
+                  "key_code": "semicolon",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "escape" }]
+              },
+
+              {
+                "type": "basic",
+                "conditions": [
+                  {
+                    "type": "variable_if",
+                    "name": "caps_arrows_mode",
+                    "value": 1
+                  }
+                ],
+                "from": {
+                  "key_code": "n",
+                  "modifiers": { "optional": ["any"] }
+                },
                 "to": [{ "key_code": "delete_or_backspace" }]
               },
               {
@@ -171,7 +192,10 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "m" },
+                "from": {
+                  "key_code": "m",
+                  "modifiers": { "optional": ["any"] }
+                },
                 "to": [{ "key_code": "return_or_enter" }]
               },
 
@@ -184,8 +208,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "w" },
-                "to": [{ "key_code": "open_bracket" }]
+                "from": {
+                  "key_code": "w",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "open_bracket", "modifiers": ["any"] }]
               },
               {
                 "type": "basic",
@@ -196,8 +223,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "e" },
-                "to": [{ "key_code": "close_bracket" }]
+                "from": {
+                  "key_code": "e",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "close_bracket", "modifiers": ["any"] }]
               },
               {
                 "type": "basic",
@@ -208,8 +238,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "r" },
-                "to": [{ "key_code": "backslash" }]
+                "from": {
+                  "key_code": "r",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "backslash", "modifiers": ["any"] }]
               },
 
               {
@@ -221,7 +254,10 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "a" },
+                "from": {
+                  "key_code": "a",
+                  "modifiers": { "optional": ["any"] }
+                },
                 "to": [{ "key_code": "9", "modifiers": ["left_shift"] }]
               },
               {
@@ -233,7 +269,10 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "s" },
+                "from": {
+                  "key_code": "s",
+                  "modifiers": { "optional": ["any"] }
+                },
                 "to": [{ "key_code": "0", "modifiers": ["left_shift"] }]
               },
 
@@ -246,7 +285,10 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "d" },
+                "from": {
+                  "key_code": "d",
+                  "modifiers": { "optional": ["any"] }
+                },
                 "to": [{ "key_code": "comma", "modifiers": ["left_shift"] }]
               },
               {
@@ -258,7 +300,10 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "f" },
+                "from": {
+                  "key_code": "f",
+                  "modifiers": { "optional": ["any"] }
+                },
                 "to": [{ "key_code": "period", "modifiers": ["left_shift"] }]
               },
 
@@ -271,8 +316,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "x" },
-                "to": [{ "key_code": "grave_accent_and_tilde" }]
+                "from": {
+                  "key_code": "x",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "grave_accent_and_tilde", "modifiers": ["any"] }]
               },
               {
                 "type": "basic",
@@ -283,8 +331,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "c" },
-                "to": [{ "key_code": "slash" }]
+                "from": {
+                  "key_code": "c",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "slash", "modifiers": ["any"] }]
               },
               {
                 "type": "basic",
@@ -295,8 +346,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "v" },
-                "to": [{ "key_code": "equal_sign" }]
+                "from": {
+                  "key_code": "v",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "equal_sign", "modifiers": ["any"] }]
               },
 
               {
@@ -308,8 +362,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "i" },
-                "to": [{ "key_code": "quote" }]
+                "from": {
+                  "key_code": "i",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "quote", "modifiers": ["any"] }]
               },
               {
                 "type": "basic",
@@ -320,8 +377,11 @@
                     "value": 1
                   }
                 ],
-                "from": { "key_code": "o" },
-                "to": [{ "key_code": "semicolon" }]
+                "from": {
+                  "key_code": "o",
+                  "modifiers": { "optional": ["any"] }
+                },
+                "to": [{ "key_code": "semicolon", "modifiers": ["any"] }]
               },
 
               {
